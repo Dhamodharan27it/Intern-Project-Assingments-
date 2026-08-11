@@ -1,0 +1,12 @@
+{
+  "name": "week1-assignment",
+  "private": true,
+  "workspaces": [
+    "mnt/data/week 1/react-components",
+    "mnt/data/week 1/react-blog-mini-project"
+  ],
+  "scripts": {
+    "dev:react-components": "npm --prefix \"mnt/data/week 1/react-components\" run dev",
+    "dev:react-blog-mini-project": "npm --prefix \"mnt/data/week 1/react-blog-mini-project\" run dev"
+  }
+}

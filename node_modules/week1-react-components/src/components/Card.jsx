@@ -1,0 +1,1 @@
+export default function Card({title,text,tag,onSelect}){return <article className="card"><span className="tag">{tag}</span><h3>{title}</h3><p>{text}</p><button onClick={()=>onSelect(title)}>Select project</button></article>}

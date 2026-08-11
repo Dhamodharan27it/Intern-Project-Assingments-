@@ -1,0 +1,2 @@
+import {useState} from 'react';
+export default function Form({onSubmit}){const [name,setName]=useState('');return <form onSubmit={(e)=>{e.preventDefault();if(name.trim())onSubmit(name.trim())}}><label htmlFor="name">Name</label><div className="form-row"><input id="name" value={name} onChange={(e)=>setName(e.target.value)} placeholder="Enter your name"/><button className="primary" type="submit">Submit</button></div></form>}

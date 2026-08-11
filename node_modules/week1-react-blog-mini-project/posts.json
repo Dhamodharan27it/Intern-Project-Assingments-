@@ -1,0 +1,7 @@
+[
+  {"id":1,"title":"Starting with React Components","category":"React","excerpt":"A short introduction to reusable components, props and state.","date":"2026-08-05"},
+  {"id":2,"title":"Making a Portfolio Responsive","category":"Frontend","excerpt":"A few practical ideas for building a portfolio that works across screen sizes.","date":"2026-08-06"},
+  {"id":3,"title":"Learning JavaScript by Building","category":"JavaScript","excerpt":"Small projects are a useful way to practise ES6+ features and DOM events.","date":"2026-08-07"},
+  {"id":4,"title":"My First AI Project Ideas","category":"Projects","excerpt":"Notes from experimenting with AI-assisted applications and hackathon projects.","date":"2026-08-08"},
+  {"id":5,"title":"Keeping React Forms Simple","category":"React","excerpt":"How controlled inputs make form values easy to manage with state.","date":"2026-08-09"}
+]
